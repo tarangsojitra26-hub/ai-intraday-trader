@@ -163,5 +163,5 @@ app.add_handler(CommandHandler("scan", scan))
 print("AI INTRADAY TRADER started")
 app.run_polling()
 
-if name == "main":
-main()
+if __name__ == "__main__":
+    main()
